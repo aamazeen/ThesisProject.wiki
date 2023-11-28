@@ -37,7 +37,7 @@ Variables:
 * \+ is_market_open():bool
 * \+ to_buy_or_not_to_buy(temp_stock_data:dict, current_positions:dict):dict
 * \+ to_sell_or_not_to_sell(temp_stock_data:dict, current_positions:dict):dict
-* \+ update_stock_values():void
+* \+ update_stock_values(temp_stock_data:dict):void
 * \+ update_ticker_list():list
 
 ***
