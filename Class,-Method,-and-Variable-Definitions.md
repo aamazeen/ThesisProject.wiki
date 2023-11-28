@@ -32,7 +32,7 @@ Variables:
 * \+ create_stock_objects(missing_stocks:dict):void
 * \+ daily_steps():void
 * \+ execute_orders(temp_stock_data:dict, trade_decisions:dict, portfolio_positions:dict):void
-* \+ fetch_stock_data():dict
+* \+ fetch_stock_data(stock_tickers:list):dict
 * \+ find_missing_stocks(temp_stock_data:dict):dict
 * \+ is_market_open():bool
 * \+ to_buy_or_not_to_buy(temp_stock_data:dict, current_positions:dict):dict
