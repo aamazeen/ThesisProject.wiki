@@ -31,12 +31,12 @@ Variables:
 ## Methods
 * \+ create_stock_objects(missing_stocks:dict):void
 * \+ daily_steps():void
-* \+ execute_orders(temp_stock_data:dict, trade_decisions:dict, portfolio_positions:dict):void
+* \+ execute_orders(temp_stock_data:dict, trade_decisions:dict):void
 * \+ fetch_stock_data(stock_tickers:list):dict
 * \+ find_missing_stocks(temp_stock_data:dict):dict
 * \+ is_market_open():bool
-* \+ to_buy_or_not_to_buy(temp_stock_data:dict, current_positions:dict):dict
-* \+ to_sell_or_not_to_sell(temp_stock_data:dict, current_positions:dict):dict
+* \+ to_buy_or_not_to_buy(temp_stock_data:dict):dict
+* \+ to_sell_or_not_to_sell(temp_stock_data:dict):dict
 * \+ update_stock_values(temp_stock_data:dict):void
 * \+ update_ticker_list():list
 
