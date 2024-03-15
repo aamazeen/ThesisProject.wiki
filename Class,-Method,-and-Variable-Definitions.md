@@ -3,46 +3,55 @@
 ## Classes
 ### Stock
 Methods:
-* \+ company_name():String
-* \+ company_name(company_name:String):void
-* \+ current_price():float
-* \+ current_price(current_price:float):void
-* \+ open_price():float
-* \+ open_price(open_price:float):void
-* \+ Stock(ticker:String, open_price:float, current_price:float, year_high:float, year_low:float, company_name:String):void
+* \+ prices():list
+* \+ prices(prices:list):void
+* \+ returns():list
+* \+ returns(returns:list):void
+* \+ Stock(ticker:String, prices:list, returns:list):void
 * \+ ticker():String
 * \+ ticker(ticker:String):void
-* \+ year_high():float
-* \+ year_high(year_high:float):void
-* \+ year_low():float
-* \+ year_low(year_low:float):void
 
 
 Variables:
-* \- company_name:String
-* \- current_price:float
-* \- open_price:float
+* \- prices:list
+* \- returns:list
 * \- ticker:String
-* \- year_high:float
-* \- year_low:float
 
 ***
 
 ## Methods
+* \+ buy_or_sell(prices:dict, weights:dict):dict
+* \+ create_directory(directory:String, prefix:String):void
 * \+ create_stock_objects(missing_stocks:dict):void
 * \+ daily_steps():void
-* \+ execute_orders(temp_stock_data:dict, trade_decisions:dict):void
-* \+ fetch_stock_data(stock_tickers:list):dict
-* \+ find_missing_stocks(temp_stock_data:dict):dict
+* \+ establish_current_positions():void
+* \+ execute_orders(prices:dict, trade_decisions:dict):void
+* \+ fetch_stock_data():dict
+* \+ find_missing_stocks(prices:dict, returns:dict):dict
+* \+ generate_csv_filename(prefix:String):String
+* \+ get_most_recent_csv_file(directory:String, prefix:String):String
+* \+ get_most_recent_file_for_prefixes(directory:String, prefix:String):dict
+* \+ get_time_until_next_run():timedelta
 * \+ is_market_open():bool
-* \+ to_buy_or_not_to_buy(temp_stock_data:dict):dict
-* \+ to_sell_or_not_to_sell(temp_stock_data:dict):dict
-* \+ update_stock_values(temp_stock_data:dict):void
-* \+ update_ticker_list():list
+* \+ optimal_weights(returns:dict):dict
+  * \+ objective(proportions:ndarray):ndarray
+* \+ round_up(number:float, decimal_places:int):float
+* \+ update_current_positions():void
+* \+ update_stock_values(prices:dict, returns:dict):void
+* \+ write_csv_file(directory:String, prefix:String):String
 
 ***
 
 ## Variables
+* \+ current_positions:dict
+* \+ directory_path:String
+* \+ file_prefixes:list
+* \+ list_of_stocks:list
+* \+ market_open:bool
+* \+ recent_files_for_prefixes:dict
+* \+ stock_tickers:list
+* \+ tz:StaticTzInfo
+* \+ us_holidays:HolidayBase
 
 ***
 
