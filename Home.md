@@ -1,1 +1,5 @@
-Welcome to the ThesisProject wiki!
+Welcome to the ThesisProject wiki! This was Andrew Amazeen's Creative Project as a Senior at Barrett, The Honors College. This project was born out of interests in both programming and investing, with the result being a peak into the world of Quant! Please explore the documentation contained about the program structure, or clone the repository and view the README.md file for instructions on use.
+
+The following is the written paper and presentation that was delivered at the culmination of this project, providing an in-depth look into the development of this program, as well as the ideas for this program moving forward:
+* [THESIS PAPER](https://docs.google.com/document/d/1ptzQqstOzoVvcoqPBWJkaeVLzdyF_ph76XF_scSda8I/edit?pli=1)
+* [THESIS PRESENTATION](https://docs.google.com/presentation/d/13Huf7zBBWkjYuiWjOkn3559fhp4SSYGtqR-2pgxF_JM/edit#slide=id.g2cb36df7edc_0_2)
